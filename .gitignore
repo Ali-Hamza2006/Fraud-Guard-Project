@@ -1,0 +1,8 @@
+fraud_system
+gen
+test_txn
+fraud
+*.exe
+fraud_log.txt
+report.html
+.DS_Store
